@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oic-b2b-bridge"
+version = "0.1.0"
+description = "OIC-inspired B2B X12 850 inbound order ingestion bridge (local emulation)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.111.0",
+    "uvicorn==0.30.1",
+    "SQLAlchemy==2.0.31",
+    "psycopg[binary]==3.2.3",
+    "httpx==0.27.0",
+    "PyYAML==6.0.1",
+    "pydantic==2.8.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.2.2",
+]
+
+[project.scripts]
+oic-b2b = "oic_b2b_bridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

@@ -1,0 +1,19 @@
+# Business tracking fields for end-to-end traceability and support.
+tracking_fields:
+  correlation_id:
+    required: true
+    description: Stable id correlating one transaction set across hops.
+  partner_id:
+    required: true
+  interchange_control:
+    required: true
+  group_control:
+    required: false
+  transaction_control:
+    required: true
+  po_number:
+    required: true
+  state:
+    required: true
+  last_error:
+    required: false

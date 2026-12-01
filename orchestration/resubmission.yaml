@@ -1,0 +1,7 @@
+# Resubmission / dead-letter recovery policy metadata.
+resubmission:
+  enabled: true
+  eligible_categories: [TRANSIENT_EXHAUSTED]
+  block_categories: [VALIDATION]
+  max_resubmissions: 5
+  mark_resubmitted_on_success: true

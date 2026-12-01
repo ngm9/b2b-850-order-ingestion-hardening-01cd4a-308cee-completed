@@ -1,0 +1,28 @@
+# OIC-inspired trading partner configuration for inbound X12 850.
+# Keyed by ISA sender id (ISA06, trimmed).
+partners:
+  ACMEHOSP:
+    partner_id: ACME-HOSP
+    partner_name: Acme Hospital Group
+    isa_qualifier: ZZ
+    gs_id: ACMEHOSP
+    expected_version: "004010"
+    document_type: "850"
+    ack_required: true
+  NORTHWIND:
+    partner_id: NORTHWIND
+    partner_name: Northwind Health Systems
+    isa_qualifier: ZZ
+    gs_id: NORTHWIND
+    expected_version: "004010"
+    document_type: "850"
+    ack_required: true
+  MERIDIAN:
+    partner_id: MERIDIAN
+    partner_name: Meridian Care Partners
+    isa_qualifier: ZZ
+    gs_id: MERIDIAN
+    expected_version: "004010"
+    document_type: "850"
+    ack_required: true
+    active: false

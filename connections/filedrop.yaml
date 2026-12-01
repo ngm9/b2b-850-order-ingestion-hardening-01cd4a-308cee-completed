@@ -1,0 +1,7 @@
+# Local file-drop adapter (stands in for the OIC FTP adapter inbound).
+filedrop:
+  base_url: http://localhost:8082
+  inbound_path: /data/inbound
+  archive_path: /data/archive
+  file_pattern: "*.edi"
+  poll_batch_size: 25

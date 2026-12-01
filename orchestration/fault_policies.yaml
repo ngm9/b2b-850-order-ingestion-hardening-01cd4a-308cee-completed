@@ -1,0 +1,19 @@
+# OIC-inspired fault policy metadata consumed by the orchestration layer.
+# Describes intent; the orchestration code decides how to honor it.
+fault_policy:
+  transient:
+    # conditions generally considered recoverable
+    http_status: [500, 502, 503, 504]
+    on_timeout: recoverable
+    on_auth_expired: recoverable
+    max_retries: 3
+    backoff_base_seconds: 0.05
+    backoff_multiplier: 2.0
+  permanent:
+    http_status: [400, 409, 422]
+    action: dead_letter
+  dead_letter:
+    enabled: true
+    category_transient_exhausted: TRANSIENT_EXHAUSTED
+    category_permanent: PERMANENT
+    category_validation: VALIDATION

@@ -1,0 +1,10 @@
+# Local mocked Oracle ERP Cloud REST target (OAuth2 client-credentials).
+# Non-secret sandbox values only.
+erp_cloud:
+  base_url: http://localhost:8081
+  token_endpoint: /oauth2/token
+  sales_order_endpoint: /fscmRestApi/resources/salesOrders
+  client_id: oic-b2b-client
+  client_secret: sandbox-not-a-real-secret
+  scope: salesorders.write
+  request_timeout_seconds: 5
